@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "496077064344",
+    "project_id": "fir-trip-d3318",
+    "storage_bucket": "fir-trip-d3318.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:496077064344:android:9aa1530f10b24a490b28ed",
+        "android_client_info": {
+          "package_name": "com.example.triporg"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBn22w8OSl2Ozndx5BXPK_9dNPKKceNkQQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
